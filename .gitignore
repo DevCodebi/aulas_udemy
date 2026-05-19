@@ -1,0 +1,22 @@
+# Credenciais e segredos
+credentials/*.json
+!credentials/*.example.json
+!credentials/*.json.example
+.env
+.env.*
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
